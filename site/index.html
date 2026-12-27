@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PARADIS PERFORMANCE — Clés automobiles &amp; Électronique</title>
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --panel: #14181f;
+      --panel-2: #1b2029;
+      --text: #f3f5f8;
+      --muted: #a6b0be;
+      --gold: #f4b829;
+      --gold-dark: #d29a14;
+      --wa: #22c55e;
+      --border: rgba(244, 184, 41, 0.28);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(11, 13, 16, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 14px; padding: 14px 0; flex-wrap: wrap;
+    }
+    .brand { line-height: 1.15; }
+    .brand strong { color: var(--gold); font-size: 1.18rem; letter-spacing: 0.6px; display: block; }
+    .brand span { color: var(--muted); font-size: 0.74rem; letter-spacing: 1.4px; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 11px 18px; border-radius: 9px; font-weight: 700;
+      text-decoration: none; border: none; cursor: pointer; font-size: 0.94rem;
+      white-space: nowrap;
+    }
+    .btn-wa { background: var(--wa); color: #06160c; }
+    .btn-gold { background: var(--gold); color: #120d02; }
+    .btn-gold:hover { background: var(--gold-dark); }
+    .btn-dark { background: var(--panel-2); color: var(--text); border: 1px solid rgba(255,255,255,0.14); }
+
+    .banner-sec { padding: 24px 0 12px; }
+    .banner-box {
+      border: 1px solid var(--border); border-radius: 16px; overflow: hidden;
+      box-shadow: 0 12px 34px rgba(0,0,0,0.45);
+    }
+    .banner-box img { width: 100%; height: auto; display: block; }
+
+    .hero { padding: 34px 0 28px; }
+    .hero-grid {
+      display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 30px; align-items: center;
+    }
+    h1 {
+      color: var(--gold); font-size: clamp(1.8rem, 3.6vw, 2.75rem);
+      line-height: 1.12; text-transform: uppercase; margin-bottom: 12px;
+    }
+    .hero p { color: var(--muted); font-size: 1.04rem; margin-bottom: 20px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .hero-img-box {
+      border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+      aspect-ratio: 16 / 9; box-shadow: 0 10px 28px rgba(0,0,0,0.4);
+    }
+    .hero-img-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .services { padding: 14px 0 36px; }
+    .services-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;
+    }
+    .srv-card {
+      background: var(--panel); border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px; overflow: hidden; display: flex; flex-direction: column;
+    }
+    .srv-img { height: 180px; width: 100%; overflow: hidden; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .srv-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .srv-content { padding: 20px; flex-grow: 1; display: flex; flex-direction: column; gap: 8px; }
+    .srv-content h3 { font-size: 1.12rem; color: var(--gold); }
+    .srv-content p { color: var(--muted); font-size: 0.94rem; }
+
+    .carte-box {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 14px; padding: 24px; margin-bottom: 42px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px;
+    }
+    .carte-box h4 { color: var(--gold); margin-bottom: 6px; font-size: 1rem; }
+    .carte-box p { color: var(--muted); font-size: 0.92rem; }
+
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding: 24px 0; text-align: center; color: var(--muted); font-size: 0.88rem;
+    }
+
+    @media (max-width: 820px) {
+      .hero-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <strong>PARADIS PERFORMANCE</strong>
+        <span>CLÉS AUTOMOBILES &amp; ÉLECTRONIQUE</span>
+      </div>
+      <a class="btn btn-wa" href="https://wa.me/32471495719?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20une%20cl%C3%A9%20auto." target="_blank" rel="noopener">
+        WhatsApp +32 471 49 57 19
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner-sec">
+      <div class="wrap">
+        <div class="banner-box">
+          <img src="images/banner.jpg" alt="PARADIS PERFORMANCE — Clés automobiles et Électronique" />
+        </div>
+      </div>
+    </section>
+
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Programmation<br />de clés de voiture</h1>
+          <p>Service rapide, sérieux et mobile • Disponible 7j/7 sur rendez-vous • 04 71 49 57 19</p>
+          <div class="cta-row">
+            <a class="btn btn-gold" href="https://wa.me/32471495719?text=Bonjour%2C%20devis%20cl%C3%A9%20auto%20svp." target="_blank" rel="noopener">Devis gratuit via WhatsApp</a>
+            <a class="btn btn-dark" href="tel:+32471495719">Appeler : 04 71 49 57 19</a>
+          </div>
+        </div>
+        <div class="hero-img-box">
+          <img src="images/hero.jpg" alt="Programmation de clés auto" />
+        </div>
+      </div>
+    </section>
+
+    <section class="services">
+      <div class="wrap services-grid">
+        <div class="srv-card">
+          <div class="srv-img">
+            <img src="images/double-cle.jpg" alt="Double de clés de voiture" />
+          </div>
+          <div class="srv-content">
+            <h3>Double de Clés</h3>
+            <p>Copie et programmation rapide d’une clé de secours (classique ou télécommande) sur place.</p>
+          </div>
+        </div>
+        <div class="srv-card">
+          <div class="srv-img">
+            <img src="images/urgence.jpg" alt="Perte totale de clés auto" />
+          </div>
+          <div class="srv-content">
+            <h3>Perte Totale — Solution Rapide</h3>
+            <p>Ouverture sans dégât et programmation de nouvelles clés même sans aucun double.</p>
+          </div>
+        </div>
+        <div class="srv-card">
+          <div class="srv-img">
+            <img src="images/reparation.jpg" alt="Réparation de clés et télécommandes" />
+          </div>
+          <div class="srv-content">
+            <h3>Réparation &amp; Coques</h3>
+            <p>Remplacement de boîtiers, boutons, piles et diagnostic électronique avec solutions fiables.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="carte-box">
+        <div>
+          <h4>Clés automobiles</h4>
+          <p>Programmation, copie, clés perdues, télécommandes et coques toutes marques.</p>
+        </div>
+        <div>
+          <h4>Électronique &amp; Performance</h4>
+          <p>Stage 1, diagnostic et solutions FAP / DPF, AdBlue / SCR et vanne EGR.</p>
+        </div>
+        <div>
+          <h4>Contact direct</h4>
+          <p>Téléphone / WhatsApp : 04 71 49 57 19 — Disponible 7j/7 sur rendez-vous.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 PARADIS PERFORMANCE — Clés automobiles &amp; Électronique</div>
+  </footer>
+</body>
+</html>
